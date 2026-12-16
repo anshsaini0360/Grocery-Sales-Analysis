@@ -1,0 +1,7 @@
+Total: 36,432 orders, ₹1.69 Cr revenue, average order ₹464.
+Monthly revenue grew 90% from 2026-01 to 2026-11.
+Staples is the biggest category: 35% of revenue from 20% of orders.
+Busiest slot: Sat 7pm, 618 orders.
+Weekends average 124 orders a day against 103 on weekdays.
+Slowest deliveries are for orders placed at 7pm: 40 min on average, 18% late (overall 6.6%).
+Chennai has the highest late share at 13.2%.

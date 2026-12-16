@@ -1,0 +1,21 @@
+city,category,revenue,share_in_city_pct
+Bengaluru,Staples,1992225.0,35.4
+Bengaluru,Fruits & vegetables,1057694.0,18.8
+Bengaluru,Snacks & beverages,978353.0,17.4
+Bengaluru,Household,861101.0,15.3
+Bengaluru,Dairy & eggs,730799.0,13.0
+Chennai,Staples,977921.0,34.8
+Chennai,Fruits & vegetables,521945.0,18.6
+Chennai,Snacks & beverages,505015.0,18.0
+Chennai,Household,458043.0,16.3
+Chennai,Dairy & eggs,348997.0,12.4
+Hyderabad,Staples,1682152.0,35.3
+Hyderabad,Fruits & vegetables,905179.0,19.0
+Hyderabad,Snacks & beverages,847561.0,17.8
+Hyderabad,Household,707467.0,14.8
+Hyderabad,Dairy & eggs,622406.0,13.1
+Pune,Staples,1309935.0,35.4
+Pune,Snacks & beverages,684829.0,18.5
+Pune,Fruits & vegetables,682197.0,18.5
+Pune,Household,569504.0,15.4
+Pune,Dairy & eggs,449637.0,12.2
